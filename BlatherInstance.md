@@ -8,6 +8,7 @@ BlatherContent highscoreContent = instance.GetContent("Highscore");
 // Attach to a TextMeshPro Element or a Text Element
 instance.Attach(this.GetComponent<TMP_Text>());
 instance.Attach(this.GetComponent<UI.Text>());
+
 // update a content value:
 highscoreContent.Value = 1024;
 ```
