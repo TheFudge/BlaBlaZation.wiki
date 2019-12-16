@@ -1,6 +1,6 @@
 # Usage
 To user an instance, you need to retrieve it. You can specify the container it is in or dont specify a container. If no container is specified the default container will be used.
-```chsarp
+```csharp
 BlatherInstance instance = BlatherInstance.Get(string key)
 instance.SetContent("Highscore", 55).SetContent("Player", Player.Name);
 BlatherContent highscoreContent = instance.GetContent("Highscore");
