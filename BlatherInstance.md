@@ -27,4 +27,4 @@ Sets the variable to another BlatherInstance.
 Returns itself.
 
 ## BlatherContent GetContent(string variable)
-Gets a BlatherContent to be updated outside 
+Gets a BlatherContent.
