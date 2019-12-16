@@ -112,3 +112,20 @@ You may see the beauty if you combine that with functions:
 Hallo Marvin! [Player.Wears(Glasses)|Zieh mal die Brille aus. Es ist 12 Uhr.|]
 Hey Marvin! [Player.Wears(Glasses)|Take off your glasses. It is 12 o'clock.|]
 ```
+# Special Characters
+Soft hyphens and other UTF-8 characters often do not work when loading via webpages or wont be shown in WYSWIG editors. To counter that here are alternative ways to specify a special character.
+## Soft-Hyphens
+Soft Hyphens can be added with <shy> (*s*oft-*hy*phen).
+This will be changed to the utf-8 value.
+## Line-Breaks
+As we work with unity you can use <br> to add a line break. In the parsing process this will be changes to \r\n as it is shorter and any text editor can understand it.
+## No-Break Space
+A space that wont break you need? you got it! Use <nb> or < > to add a no break space key.
+This will be changed to the utf-8 value.
+## Project colors
+With Text Mesh Pro you can use inline colors with <color=#ffffff>text</color> to colorize the content.
+But most of the time you do not want a magic color code in your translation. For that every key will be scanned for pre defined Color key words (in the settings file in your unity project).
+Instead of <color=#ffffff> you can write color=AwesomeYellow. The color will be added during the parsing process. (You can change this behaviour.
+```
+This <color=AwesomeColor>text is in my color!</color>
+```
