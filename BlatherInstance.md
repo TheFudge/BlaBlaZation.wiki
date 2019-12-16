@@ -4,6 +4,7 @@ To user an instance, you need to retrieve it. You can specify the container it i
 BlatherInstance instance = BlatherInstance.Get(string key)
 instance.SetContent("Highscore", 55).SetContent("Player", Player.Name);
 BlatherContent highscoreContent = instance.GetContent("Highscore");
+
 // Attach to a TextMeshPro Element or a Text Element
 instance.Attach(this.GetComponent<TMP_Text>());
 instance.Attach(this.GetComponent<UI.Text>());
