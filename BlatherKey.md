@@ -14,5 +14,5 @@ Gets a new instance, but shorter.
 Gets a new instance. Instances hold the specific informations about a key and its content.
 ```csharp
 BlatherKey key = BlatherKey.Get("TestKey");
-BlatherInstance instance = this.GetInstance();
+BlatherInstance instance = key.GetInstance();
 ```
