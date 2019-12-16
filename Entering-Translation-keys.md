@@ -32,7 +32,16 @@ You bought 5 fruits.
 If you use <?>:
 ```text
 [Fruit|Du kaufst <?>Frucht.|Du kaufst unglaubliche <?> Früchte!]
-[Fruit|You buy <?> fruit.|You buy incredibly <?> fruits!]
+[Fruit|You buy <?> fruit.|You buy incredible <?> fruits!]
+```
+```text
+// singular
+Du kaufst 1 Frucht.
+You bought 1 fruit.
+
+// plural
+Du kaufst unglaubliche 5 Früchte.
+You bought incredible 5 fruits.
 ```
 This is not the best example, I know ;)
 ## Using Translation for certain values
@@ -42,7 +51,7 @@ You can even specify a region with *X>Variable<Y*.
 Du kaufst [0<=Fruit>=12] Früchte.
 You bought [0<=Fruit<=12] fruits.
 ```
-No the localization script will check the values of *FruitN* - where N is the value - and print the values of it.
+The localization script will check the values of *FruitN* - where N is the value - and print the values of it.
 For example: 
 ```text
 // Value is 0
