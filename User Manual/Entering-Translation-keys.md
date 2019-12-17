@@ -2,7 +2,7 @@ You can not only translate normal text, but give that text dynamic elements.
 # Variables
 Variables help you write a text or some other translatable string once and specifiy dynamic parts of that text. 
 ## Simple Variable
-A simple Variable can be set by code with *string, integer, float, boolean and BlatherInstance* values. just write the name of the variable in brackets: 
+A simple Variable can be set by code with *string, integer, float, boolean and BlaInstance* values. just write the name of the variable in brackets: 
 ```text
 Das kaufst [Amount] Früchte.
 You bought [Amount] fruits.

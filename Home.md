@@ -1,1 +1,1 @@
-Welcome to the BlatherLocalization wiki!
+Welcome to the BlaBlaZation wiki!
