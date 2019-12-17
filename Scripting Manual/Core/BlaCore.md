@@ -37,4 +37,4 @@ Note: A container can be loaded automatically if a key wants to use it.
 
 ### BlaContainer BlaCore.Container(string container)
 Gets the specified container to be used to get keys inside of the container.
-
+If the container does not exist it will create a new empty container.
