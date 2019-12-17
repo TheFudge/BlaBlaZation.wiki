@@ -25,12 +25,15 @@ de: Das ist meine Übersetzung.
 en: This is my translation.
 MySecondKey
 de: Das ist eine zweite Übersetzung.
-en: This is another translation.```
+en: This is another translation.
+```
 You can also specify if a text file is only used for one language:
-```#BlaBlaZation/Multiple
+```
+#BlaBlaZation/Multiple
 #Lang:de
 MyFirstKey: Das ist meine Übersetzung.
-MySecondKey: Das ist eine zweite Übersetzung.```
+MySecondKey: Das ist eine zweite Übersetzung.
+```
 
 Empty line will be ignored in multiple mode.
 If you set it to Single Mode you can use line breaks as usual.
